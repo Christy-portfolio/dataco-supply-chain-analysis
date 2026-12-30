@@ -233,7 +233,7 @@ Fifteen measures are used in total. They are all listed in the project report.
 ```
 dataco-supply-chain-analysis/
 ├── README.md
-├── DataCo_Supply_Chain_Dashboard.pbix
+├── [PowerBI-Dashboard](DataCo_Supply_Chain_Dashboard.pbix)
 ├── sql/
 │   └── DataCo_Cleaning.sql
 ├── docs/
