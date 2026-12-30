@@ -230,8 +230,8 @@ Fifteen measures are used in total. They are all listed in the project report.
 
 ## Repository structure
 
--[powerbi](
--[sql]([DataCo_Cleaning.sql](sql/DataCo_Cleaning.sql))
+-[powerbi](Powerbi)
+-[sql](sql)
 
 ## How to use this project
 
