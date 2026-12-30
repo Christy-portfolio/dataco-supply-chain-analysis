@@ -230,22 +230,8 @@ Fifteen measures are used in total. They are all listed in the project report.
 
 ## Repository structure
 
-```
-dataco-supply-chain-analysis/
-├── README.md
-├── [PowerBI_Dashboard](./DataCo_Supply_Chain_Dashboard.pbix)
-├── sql/
-│   └── DataCo_Cleaning.sql
-├── docs/
-│   └── DataCo_Supply_Chain_Project_Report.docx
-└── screenshots/
-    ├── 01-executive-summary.png
-    ├── 02-sales-and-profit.png
-    ├── 03-delivery-performance.png
-    └── 04-markets-and-orders.png
-```
-
----
+-[powerbi](
+-[sql]([DataCo_Cleaning.sql](sql/DataCo_Cleaning.sql))
 
 ## How to use this project
 
