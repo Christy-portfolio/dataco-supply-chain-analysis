@@ -135,7 +135,7 @@ Each dashboard page includes dropdown slicers for Year, Market, and Department, 
 | Grain | One row is one item on an order |
 | Coverage | 65,752 orders, 20,652 customers, 164 order countries, 5 markets, 11 departments |
 
-The raw CSV is **not included** in this repository because of its size. Download it from its original source and follow [How to use this project](#how-to-use-this-project).
+The raw CSV is **not included** in this repository because of its size. Download it from [Kaggle](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis).
 
 Two other files came with the data and were **not used** in the analysis: a column description file (used only as a reference) and a website access log, which has no order or customer key and cannot be linked to purchases.
 
