@@ -65,7 +65,6 @@ The work follows a complete analytics workflow:
 
 ## Dashboard preview
 
-> Screenshots are stored in the `screenshots` folder.
 
 ### 1. Executive Summary
 
