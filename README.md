@@ -69,29 +69,22 @@ The work follows a complete analytics workflow:
 
 ### 1. Executive Summary
 
-
-![Executive Summary](screenshots/01-executive-summary.png)
-
+![Executive Summary](Executive_Summary.png)
 
 
 ### 2. Sales and Profit
 
-
-![Sales and Profit](screenshots/02-sales-and-profit.png)
-
+![Sales and Profit](Sales_and_Profit.png)
 
 
 ### 3. Delivery Performance
 
-
-![Delivery Performance](screenshots/03-delivery-performance.png)
-
+![Delivery Performance](Delivery_Performance.png)
 
 
 ### 4. Markets and Orders
 
-
-![Markets and Orders](screenshots/04-markets-and-orders.png)
+![Markets and Orders](Markets_and_Orders.png)
 
 
 
