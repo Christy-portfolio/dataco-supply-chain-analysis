@@ -259,7 +259,3 @@ dataco-supply-chain-analysis/
 4. In Power BI Desktop, connect to your SQL Server, choose the `DataCo` database and load `orders_clean`.
 5. Create the date table, the relationship and the measures described above.
 
-
-````
-
-Paste it into the README on GitHub (pencil icon, select all, paste), then click **Commit changes**. Tell me when it's in.
