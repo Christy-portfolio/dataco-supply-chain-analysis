@@ -86,8 +86,7 @@ The work follows a complete analytics workflow:
 ![Markets and Orders](Markets_and_Orders.png)
 
 
-
-Every page has dropdown slicers for **Year**, **Market** and **Department**, so any chart can be filtered the same way.
+Each dashboard page includes dropdown slicers for Year, Market, and Department, allowing users to interactively filter the visuals and explore business performance across different dimensions.
 
 
 ## Business questions
